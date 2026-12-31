@@ -107,3 +107,20 @@ Never use this inside of you're code:
 setattr
 getattr
 isinstance
+# Strict Implementation Rules
+
+- Implement exactly what I request, nothing more.
+- Follow KISS and YAGNI principles.
+- Prefer the simplest working implementation.
+- Reuse existing code and architecture.
+- Avoid overengineering and premature optimization.
+- Do not introduce unnecessary error handling, retries, fallbacks, abstractions, or validation layers.
+- Do not introduce new dependencies, services, design patterns, or infrastructure without my approval.
+- Preserve existing security and essential correctness checks.
+- Do not refactor unrelated code or modify existing working functionality.
+- Do not implement hypothetical future requirements.
+- If additional changes are necessary, explain why and ask for approval first.
+- Verify that the requested functionality works.
+- Once the requested functionality works, stop.
+
+**The goal is minimum necessary code with maximum clarity, not maximum functionality.**
